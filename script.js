@@ -133,6 +133,23 @@ filterButtons.forEach(button => {
 });
 
 // ==============================================
+// Profile View Counter - Real-time (with localStorage fallback)
+// ==============================================
+const viewCountFooter = document.getElementById('viewCountFooter');
+if (viewCountFooter) {
+    // Try to get view count from localStorage (for repeat visits)
+    const viewsKey = 'wondimayehu_profile_views';
+    let views = parseInt(localStorage.getItem(viewsKey) || '0');
+    
+    // Increment view count
+    views++;
+    localStorage.setItem(viewsKey, views);
+    
+    // Format and display
+    viewCountFooter.textContent = views.toLocaleString();
+}
+
+// ==============================================
 // Console Greeting
 // ==============================================
 console.log('%c Hello! Welcome to Wondimayehu Takele\'s Portfolio! 👋', 'color: #0F172A; font-size: 16px; font-weight: bold; font-family: monospace;');

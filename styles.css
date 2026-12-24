@@ -331,6 +331,36 @@ img { max-width: 100%; display: block; }
     flex-wrap: wrap;
 }
 
+.btn-text {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--accent-color);
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 0.5rem 0.75rem;
+    border-radius: 6px;
+    transition: var(--transition);
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-text svg {
+    width: 18px;
+    height: 18px;
+    transition: var(--transition);
+}
+
+.btn-text:hover {
+    color: var(--accent-hover);
+    transform: translateY(-2px);
+}
+
+.btn-text:hover svg {
+    transform: translateX(4px);
+}
+
 .btn {
     display: inline-flex;
     align-items: center;
@@ -419,6 +449,44 @@ img { max-width: 100%; display: block; }
     color: var(--text-muted);
     text-transform: uppercase;
     letter-spacing: 0.08em;
+}
+
+/* Profile View Counter */
+.profile-views {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    width: fit-content;
+    transition: var(--transition);
+}
+
+.profile-views svg {
+    width: 18px;
+    height: 18px;
+    stroke: currentColor;
+}
+
+.profile-views:hover {
+    background: var(--bg-secondary);
+    border-color: var(--accent-color);
+    color: var(--accent-color);
+}
+
+.view-count {
+    font-family: var(--code-font);
+    font-weight: 700;
+    color: var(--accent-color);
+}
+
+.views-label {
+    opacity: 0.7;
 }
 
 /* ==============================================
@@ -784,6 +852,38 @@ img { max-width: 100%; display: block; }
 
 .footer p {
     color: var(--text-muted);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.profile-views-footer {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: var(--text-muted);
+}
+
+.profile-views-footer svg {
+    width: 16px;
+    height: 16px;
+    stroke: currentColor;
+}
+
+.view-count-footer {
+    font-family: var(--code-font);
+    font-weight: 700;
+    color: var(--accent-color);
 }
 
 /* ==============================================
